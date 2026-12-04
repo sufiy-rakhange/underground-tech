@@ -71,7 +71,7 @@ function VideoCard({ video, index }) {
                 </p>
 
                 <div className="mt-4 flex items-center justify-between">
-                    <span className="text-xs font-medium tracking-wide text-zinc-500">
+                    <span className="text-xs font-medium tracking-wide text-zinc-100 transition-colors duration-300 group-hover:text-red-400">
                         UNDERGROUND TECH
                     </span>
 
@@ -91,7 +91,7 @@ function Videos() {
     return (
         <section
             id="videos"
-            className="relative overflow-hidden bg-zinc-950 px-5 py-24 sm:px-8 sm:py-32 lg:px-12"
+            className="relative overflow-hidden bg-zinc-950 px-5 py-8 sm:px-8 lg:px-12"
         >
             {/* Ambient background */}
             <div className="pointer-events-none absolute -left-40 top-20 h-96 w-96 rounded-full bg-red-600/5 blur-[130px]" />
@@ -117,7 +117,7 @@ function Videos() {
                             Latest <span className="text-red-500">Videos.</span>
                         </h2>
 
-                        <p className="mt-4 max-w-xl text-sm leading-7 text-zinc-400 sm:text-base">
+                        <p className="mt-4 max-w-xl text-sm leading-7 text-zinc-250 sm:text-base">
                             Fresh reviews, hands-on testing, and tech worth talking about.
                         </p>
                     </div>
@@ -126,7 +126,7 @@ function Videos() {
                         href="https://www.youtube.com/@UndergroundTech/videos"
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="group inline-flex w-fit items-center gap-3 rounded-full border border-white/10 px-5 py-3 text-sm font-semibold text-white transition-all hover:border-red-500/40 hover:bg-red-500/5"
+                        className="group inline-flex w-fit items-center gap-3 rounded-full border border-white/50 px-5 py-3 text-sm font-semibold text-white transition-all hover:border-red-500/40 hover:bg-red-500/5"
                     >
                         <Play size={18} className="text-red-500" />
                         View All Videos
