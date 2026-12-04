@@ -84,7 +84,7 @@ function Categories() {
                         Explore <span className="text-red-500">Tech</span>
                     </h2>
 
-                    <p className="mt-4 text-sm leading-7 text-zinc-400 sm:text-base">
+                    <p className="mt-4 text-sm leading-7 text-zinc-200 sm:text-base">
                         From everyday gadgets to cutting-edge technology.
                         Find something that sparks your curiosity.
                     </p>
@@ -98,13 +98,13 @@ function Categories() {
                         return (
                             <motion.a
                                 key={category.number}
-                                href="#videos"
+                                // href="#videos"
                                 initial={{ opacity: 0, y: 25 }}
                                 whileInView={{ opacity: 1, y: 0 }}
                                 viewport={{ once: true, amount: 0.15 }}
                                 transition={{ duration: 0.5, delay: index * 0.08 }}
-                                whileHover={{ y: -5 }}
-                                className="group relative overflow-hidden rounded-2xl border border-white/5 bg-zinc-950 p-6 transition-colors duration-300 hover:border-red-500/30 sm:p-8"
+                                whileHover={{ y: -10 }}
+                                className="group relative overflow-hidden rounded-2xl border border-white/30 bg-zinc-950 p-6 transition-colors duration-300 hover:border-red-500/30 sm:p-8"
                             >
                                 {/* Gradient background */}
                                 <div
@@ -123,7 +123,7 @@ function Categories() {
                                         </div>
 
                                         {/* Number */}
-                                        <span className="text-xs font-medium tracking-widest text-zinc-600">
+                                        <span className="text-xs font-medium tracking-widest text-zinc-600 transition-colors duration-300 group-hover:text-red-400">
                                             {category.number}
                                         </span>
                                     </div>
@@ -132,12 +132,12 @@ function Categories() {
                                         {category.name}
                                     </h3>
 
-                                    <p className="mt-3 max-w-xs text-sm leading-6 text-zinc-500">
+                                    <p className="mt-3 max-w-xs text-sm leading-6 text-zinc-500 transition-colors duration-300 group-hover:text-zinc-200">
                                         {category.description}
                                     </p>
 
                                     {/* Explore link */}
-                                    <div className="mt-7 flex items-center justify-between">
+                                    {/* <div className="mt-7 flex items-center justify-between">
                                         <span className="text-xs font-semibold tracking-wide text-zinc-500 transition-colors duration-300 group-hover:text-red-400">
                                             EXPLORE CATEGORY
                                         </span>
@@ -146,7 +146,7 @@ function Categories() {
                                             size={18}
                                             className="text-zinc-600 transition-all duration-300 group-hover:-translate-y-1 group-hover:translate-x-1 group-hover:text-red-500"
                                         />
-                                    </div>
+                                    </div> */}
                                 </div>
                             </motion.a>
                         );
