@@ -83,13 +83,13 @@ function About() {
                             </motion.div>
 
                             {/* Floating label */}
-                            <div className="absolute left-5 top-5 flex items-center gap-2 rounded-full border border-white/10 bg-black/30 px-4 py-2 backdrop-blur-md">
+                            <div className="absolute left-5 top-5 flex items-center gap-2 rounded-full border border-white bg-black/30 px-4 py-2 backdrop-blur-md">
                                 <Sparkles size={14} className="text-red-400" />
                                 <span className="text-xs text-zinc-300">Stay curious</span>
                             </div>
 
                             {/* Bottom label */}
-                            <div className="absolute bottom-5 right-5 rounded-xl border border-white/10 bg-black/40 px-4 py-3 backdrop-blur-md">
+                            <div className="absolute bottom-5 right-5 rounded-xl border border-white bg-black/40 px-4 py-3 backdrop-blur-md">
                                 <p className="text-xs font-bold text-white">
                                     TECH. TESTED. EXPLAINED.
                                 </p>
@@ -98,7 +98,7 @@ function About() {
                     </div>
 
                     {/* Floating accent */}
-                    <div className="absolute -bottom-5 -right-5 hidden h-24 w-24 rounded-2xl border border-red-500/20 bg-red-600/5 sm:block" />
+                    {/* <div className="absolute -bottom-5 -right-5 hidden h-24 w-24 rounded-2xl border border-red-500/20 bg-red-600/5 sm:block" /> */}
                 </motion.div>
 
                 {/* Right content */}
